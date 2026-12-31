@@ -1,0 +1,35 @@
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#10132f;color:white;font-family:Arial,sans-serif;line-height:1.6}
+.hero{text-align:center;min-height:90vh;padding:80px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(140deg,#34205f,#143d69,#742b78)}
+.hero h1{font-size:clamp(3rem,10vw,6rem);line-height:1.05}
+.hero h1 span{color:#ffd47c}
+.hero p{max-width:550px}
+.primary,button{border:0;border-radius:30px;padding:15px 24px;font-weight:bold;font-size:1rem;cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:linear-gradient(90deg,#ffbf69,#ff6d9d);color:#281532}
+.balloons{font-size:2rem;margin-top:35px;animation:bob 2s infinite alternate}
+@keyframes bob{to{transform:translateY(-15px)}}
+.section{max-width:900px;margin:auto;padding:75px 20px;text-align:center}
+.eyebrow{color:#ffd47c;font-weight:bold;letter-spacing:3px;font-size:.8rem}
+h2{font-size:clamp(2rem,6vw,3rem)}
+.choices{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin:25px}
+.yes{background:#75e3b2;color:#12352c}
+.no{background:#ff7996;color:#451525;position:relative}
+#gameMessage{color:#ffd47c;font-weight:bold;min-height:30px}
+.party-art{padding:35px 15px;border-radius:25px;background:linear-gradient(140deg,#513078,#173f70);border:2px solid #ffffff33;overflow:hidden}
+.party-art h2{color:#ffd47c;text-shadow:0 3px 15px #ff7199}
+.decor{font-size:2rem;animation:bob 2s infinite alternate}
+.cake{font-size:5rem;margin:20px;animation:bob 1.5s infinite alternate}
+.character-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:15px}
+.character-grid article,.letter,.photo-grid div{background:#ffffff12;border:1px solid #ffffff22;border-radius:20px;padding:22px}
+.emoji{font-size:3rem}
+.character-grid h3{color:#ffd47c}
+.letter{max-width:700px;margin:20px auto;text-align:left;background:#fff0f5;color:#35213f;padding:30px}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px}
+.photo-grid div{min-height:150px;display:grid;place-content:center;font-size:1.3rem}
+.finale{text-align:center;padding:80px 20px;background:linear-gradient(140deg,#40205f,#143d69)}
+footer{text-align:center;padding:25px;color:#aaa}
+.confetti{pointer-events:none;position:fixed;inset:0;z-index:5;overflow:hidden}
+.confetti i{position:absolute;top:-20px;width:9px;height:15px;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
