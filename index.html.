@@ -1,0 +1,97 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Mahmoud! 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="confetti"></div>
+
+<header class="hero">
+<p>✨ A VERY SPECIAL FAMILY CELEBRATION ✨</p>
+<h1>HAPPY BIRTHDAY<br><span>MAHMOUD!</span></h1>
+<p>Today, the world's best advice-giver gets his own surprise.</p>
+<a class="primary" href="#surprise">OPEN YOUR SURPRISE ↓</a>
+<div class="balloons">🎈 🎉 🎂 🎈</div>
+</header>
+
+<main>
+<section class="section" id="surprise">
+<p class="eyebrow">FIRST… A LITTLE TEST</p>
+<h2>Do you accept that today is ALL about you?</h2>
+<p>Choose wisely, Mahmoud. The family is watching. 👀</p>
+<div class="choices">
+<button class="yes" id="yesBtn">YES, obviously! 😎</button>
+<button class="no" id="noBtn">NO 🙄</button>
+</div>
+<p id="gameMessage"></p>
+</section>
+
+<section class="section">
+<p class="eyebrow">THE BIG REVEAL</p>
+<h2>SUPRIIIISE! 🎊</h2>
+<p>Shiko, Mara3esh and Amar have been planning this!</p>
+<div class="party-art">
+<div class="decor">🎈 🎊 🎈 🎉 🎈</div>
+<div class="cake">🎂</div>
+<h2>HAPPY BIRTHDAY MAHMOUD!</h2>
+<div class="decor">✨ 💜 ✨ 💛 ✨</div>
+</div>
+</section>
+
+<section class="section">
+<p class="eyebrow">THE PARTY CREW</p>
+<h2>Four main characters. One lucky dad.</h2>
+<div class="character-grid">
+<article><div class="emoji">🧕🏻</div><h3>Amar</h3><p>Glasses, hijab and a flowy dress. The elegant party planner.</p></article>
+<article><div class="emoji">🌀</div><h3>Shiko</h3><p>Short curly hair and chubby cheeks. The mischief department.</p></article>
+<article><div class="emoji">👓</div><h3>Mara3esh</h3><p>Long curly hair, green eyes and glasses. The big-idea department.</p></article>
+<article><div class="emoji">👑</div><h3>Mahmoud</h3><p>Short curls, a short beard with some silver, navy polo and black trousers. The birthday legend.</p></article>
+</div>
+</section>
+
+<section class="section">
+<p class="eyebrow">A MESSAGE FROM YOUR THREE FAVOURITE PEOPLE</p>
+<h2>Dear Mahmoud… ❤️</h2>
+<div class="letter">
+<p>Happy birthday to our funny, protective, hardworking and loving dad.</p>
+<p>Thank you for always looking out for us, giving us advice (even when we did not ask 😂), checking where everyone is going, and making the same jokes until we finally laugh.</p>
+<p>You can be strict, dramatic and impossible to argue with sometimes — but we know how much love is behind it all.</p>
+<p>We hope this year brings you happiness, good health, success and all the beautiful things you deserve. We love you more than words can explain.</p>
+<p>With lots of love,<br><b>Shiko, Mara3esh & Amar</b> 💗</p>
+</div>
+</section>
+
+<section class="section">
+<p class="eyebrow">OUR LITTLE TIME CAPSULE</p>
+<h2>Favourite memories 📸</h2>
+<p>Our family pictures will go here!</p>
+<div class="photo-grid">
+<div>📷<br>Memory 1</div>
+<div>📷<br>Memory 2</div>
+<div>📷<br>Memory 3</div>
+</div>
+</section>
+
+<section class="section">
+<p class="eyebrow">A SPECIAL MESSAGE</p>
+<h2>Our birthday video 🎬</h2>
+<div class="letter">
+🎥 Our personal birthday wishes will go here!
+</div>
+</section>
+
+<section class="finale">
+<h2>WE LOVE YOU, MAHMOUD! ❤️</h2>
+<p>Make a wish and save us a piece of that giant cake!</p>
+<div class="cake">🎂</div>
+<button class="primary" id="celebrateBtn">MAKE IT RAIN CONFETTI 🎉</button>
+</section>
+</main>
+<footer>Made with love by Shiko, Mara3esh & Amar ❤️</footer>
+<script src="script.js"></script>
+</body>
+</html>
